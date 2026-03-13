@@ -1,0 +1,14 @@
+C:\visual\1\bin\Debug\net8.0\1.exe
+C:\visual\1\bin\Debug\net8.0\1.deps.json
+C:\visual\1\bin\Debug\net8.0\1.runtimeconfig.json
+C:\visual\1\bin\Debug\net8.0\1.dll
+C:\visual\1\bin\Debug\net8.0\1.pdb
+C:\visual\1\obj\Debug\net8.0\1.GeneratedMSBuildEditorConfig.editorconfig
+C:\visual\1\obj\Debug\net8.0\1.AssemblyInfoInputs.cache
+C:\visual\1\obj\Debug\net8.0\1.AssemblyInfo.cs
+C:\visual\1\obj\Debug\net8.0\1.csproj.CoreCompileInputs.cache
+C:\visual\1\obj\Debug\net8.0\1.dll
+C:\visual\1\obj\Debug\net8.0\refint\1.dll
+C:\visual\1\obj\Debug\net8.0\1.pdb
+C:\visual\1\obj\Debug\net8.0\1.genruntimeconfig.cache
+C:\visual\1\obj\Debug\net8.0\ref\1.dll
